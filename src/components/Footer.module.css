@@ -1,0 +1,126 @@
+.footer {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: 2.5rem;
+  background: #000;
+  color: #9ca3af;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .inner {
+    padding: 1.75rem 1.5rem 2rem;
+  }
+}
+
+.brand {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #1f2937;
+}
+
+.brandLogo {
+  width: auto;
+  height: 1.5rem;
+  display: block;
+}
+
+.brandDesc {
+  margin-top: 0.5rem;
+  color: #6b7280;
+  max-width: 36rem;
+  line-height: 1.5;
+}
+
+.company {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.companyRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0;
+}
+
+.companyItem {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.sep {
+  display: none;
+  margin: 0 0.5rem;
+  color: #374151;
+}
+
+.label {
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+@media (min-width: 640px) {
+  .companyItem {
+    display: inline;
+    margin-top: 0;
+  }
+
+  .sep {
+    display: inline;
+  }
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #1f2937;
+}
+
+@media (min-width: 1024px) {
+  .bottom {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.contactLink {
+  transition: color 0.2s ease;
+  word-break: break-all;
+}
+
+.contactLink:hover {
+  color: #fff;
+}
+
+.copy {
+  font-size: 0.75rem;
+  color: #4b5563;
+  text-align: left;
+  line-height: 1.4;
+}
+
+@media (min-width: 1024px) {
+  .copy {
+    text-align: right;
+  }
+}
